@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 import './Contact.css'
 import HudButton from '../ui/HudButton'
 import theme_pattern from '../../assets/theme_pattern.svg'
@@ -7,25 +7,40 @@ import location_icon from '../../assets/location_icon.svg'
 import call_icon from '../../assets/call_icon.svg'
 
 const Contact = () => {
+  const [status, setStatus] = useState('idle'); // idle | submitting | success | error
+  const [errorMsg, setErrorMsg] = useState('');
 
   const onSubmit = async (event) => {
     event.preventDefault();
-    const formData = new FormData(event.target);
+    const form = event.target;
+    const formData = new FormData(form);
     const object = Object.fromEntries(formData);
     const json = JSON.stringify(object);
 
-    const res = await fetch("https://api.web3forms.com/submit", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json"
-      },
-      body: json
-    }).then((res) => res.json());
+    setStatus('submitting');
+    setErrorMsg('');
 
+    try {
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json"
+        },
+        body: json
+      }).then((res) => res.json());
 
-      alert(res.message);
-
+      if (res.success) {
+        setStatus('success');
+        form.reset();
+      } else {
+        setStatus('error');
+        setErrorMsg(res.message || 'Something went wrong. Please try again.');
+      }
+    } catch (err) {
+      setStatus('error');
+      setErrorMsg('Could not send your message. Check your connection and try again.');
+    }
   };
 
 
@@ -58,13 +73,29 @@ const Contact = () => {
         </div>
         <form onSubmit={onSubmit} className="contact-right">
         <input type="hidden" name="access_key" value="48f93888-7ed5-42a0-9deb-4cbd117f98d7"/>
-            <label htmlFor="">&gt; USER_NAME</label>
-            <input type="text" placeholder='Enter your name' name='name' />
-            <label htmlFor="">&gt; USER_EMAIL</label>
-            <input type="email" placeholder='Enter your email' name='email' />
-            <label htmlFor="">&gt; MESSAGE_PAYLOAD</label>
-            <textarea name="message" rows="8" placeholder='Enter your message'></textarea>
-            <HudButton label="Transmit" type="submit" />
+            <label htmlFor="contact-name">&gt; USER_NAME</label>
+            <input id="contact-name" type="text" placeholder='Enter your name' name='name' required minLength={2} disabled={status === 'submitting'} />
+            <label htmlFor="contact-email">&gt; USER_EMAIL</label>
+            <input id="contact-email" type="email" placeholder='Enter your email' name='email' required disabled={status === 'submitting'} />
+            <label htmlFor="contact-message">&gt; MESSAGE_PAYLOAD</label>
+            <textarea id="contact-message" name="message" rows="8" placeholder='Enter your message' required minLength={10} disabled={status === 'submitting'}></textarea>
+
+            <HudButton
+              label={status === 'submitting' ? 'Transmitting…' : 'Transmit'}
+              type="submit"
+              disabled={status === 'submitting'}
+            />
+
+            <div className="contact-status" role="status" aria-live="polite">
+              {status === 'success' && (
+                <p className="contact-status--success">
+                  Message sent — I&apos;ll reply within 24h.
+                </p>
+              )}
+              {status === 'error' && (
+                <p className="contact-status--error">{errorMsg}</p>
+              )}
+            </div>
         </form>
       </div>
     </div>

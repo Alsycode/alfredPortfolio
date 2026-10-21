@@ -271,3 +271,17 @@
 
 /* liquid-metal submit button spacing */
 .contact-right .lm-btn{ margin-top: 15px; margin-bottom: 50px; }
+
+.contact-status{
+    min-height: 20px;
+    margin-top: -30px;
+    margin-bottom: 20px;
+}
+.contact-status p{
+    margin: 0;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    letter-spacing: 0.06em;
+}
+.contact-status--success{ color: #39ff88; }
+.contact-status--error{ color: #ff6b6b; }

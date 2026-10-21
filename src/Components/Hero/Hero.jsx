@@ -113,6 +113,7 @@ const Hero = () => {
 
           <div className="hero-action">
             <HudButton
+              size="lg"
               label="Initiate contact"
               icon={<ArrowRight size={16} strokeWidth={2.5} />}
               as={AnchorLink}
@@ -121,11 +122,18 @@ const Hero = () => {
             />
 
             <HudButton
+              size="sm"
+              tone="dim"
               label="Download CV"
               href="/resume-alf.pdf"
               download="Alfred-Shyam-Resume.pdf"
             />
           </div>
+
+          <p className="hero-availability">
+            <span className="hero-availability__dot" aria-hidden="true" />
+            Open to new projects — I usually reply within 24h
+          </p>
         </div>
       </div>
 

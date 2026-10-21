@@ -144,6 +144,26 @@
   flex-wrap: wrap;
 }
 
+.hero-availability{
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin: 18px 0 0;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+.hero-availability__dot{
+  width: 7px;
+  height: 7px;
+  flex: none;
+  border-radius: 50%;
+  background: #39ff88;
+  box-shadow: 0 0 8px #39ff88;
+  animation: heroBlink 1.4s steps(2) infinite;
+}
+
 /* buttons (makes use of your previous look) */
 .hero-connect,
 .btn.btn-primary{

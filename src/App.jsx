@@ -27,7 +27,7 @@ const App = () => {
               <Hero />
               <FloatingSkills />
               <About />
-              {/* <Services/> */}
+              <Services />
               <MyWork />
               <Testimonials />
               <Contact />

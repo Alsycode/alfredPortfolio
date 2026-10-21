@@ -8,6 +8,7 @@ import menu_close from '../../assets/menu_close.svg'
 const links = [
   { key: 'home', label: 'Home', href: '#home', offset: 100 },
   { key: 'about', label: 'About Me', href: '#about', offset: 50 },
+  { key: 'services', label: 'Services', href: '#services', offset: 50 },
   { key: 'work', label: 'Portfolio', href: '#work', offset: 50 },
   { key: 'contact', label: 'Contact', href: '#contact', offset: 50 },
 ]
