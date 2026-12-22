@@ -66,8 +66,22 @@ import mg9 from '../assets/miniGreens/9.webp'
 
 import portfolio_poster from '../assets/profile-cyber.webp'
 import riverine_img from '../assets/riverine-ai.jpg'
+import ember_img from '../assets/ember-and-bun.webp'
 
 const mywork_data = [
+  {
+    w_no: 0,
+    w_name: "Ember & Bun — Smash Burger Scroll Story",
+    w_img: ember_img,
+    w_video: "/demo/ember-and-bun-desktop.mp4",
+    w_videos: ["/demo/ember-and-bun-desktop.mp4", "/demo/ember-and-bun-mobile.mp4"],
+    w_description:
+      "A scroll-scrubbed product story for a smash-burger kitchen, where a single burger is the hero of the whole page. Three pre-rendered clips are decoded frame by frame with WebCodecs and mp4box.js in a Web Worker, cached as bitmaps and drawn to a canvas, so the film plays forwards and backwards with your scroll without stutter: ingredients drop into place, a squeeze bottle pipes house sauce, the stack splits into labelled layers, cheese sauce pours, and the finished burger flies onto its plinth in the menu line-up. Lenis smooth scrolling, scroll-timed typography and a dedicated phone layout.",
+    tags: ["Next.js", "Canvas", "Animation", "WebCodecs", "Live"],
+    live: "https://ember-and-bun-flax.vercel.app/",
+    code: "",
+  },
+
   {
     w_no: 0,
     w_name: "riverine.ai",
