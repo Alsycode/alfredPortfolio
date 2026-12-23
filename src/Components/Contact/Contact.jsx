@@ -2,6 +2,7 @@ import React, { useState } from 'react'
 import './Contact.css'
 import HudButton from '../ui/HudButton'
 import theme_pattern from '../../assets/theme_pattern.svg'
+import SocialLinks from '../ui/SocialLinks'
 import mail_icon from '../../assets/mail_icon.svg'
 import location_icon from '../../assets/location_icon.svg'
 import call_icon from '../../assets/call_icon.svg'
@@ -61,7 +62,7 @@ const Contact = () => {
             <p>I'm currently available to take on new projects, so feel free to send me a message about anything that you want me to work on. You can contact anytime.</p>
             <div className="contact-details">
                 <div className="contact-detail">
-                    <img src={mail_icon} alt="" /> <p>shyamalfred@gmail.com</p>
+                    <img src={mail_icon} alt="" /> <p><a className="contact-mail" href="mailto:shyamalfred@gmail.com">shyamalfred@gmail.com</a></p>
                 </div>
                 <div className="contact-detail">
                     <img src={call_icon} alt="" /> <p>+91 8891581416</p>
@@ -70,6 +71,7 @@ const Contact = () => {
                     <img src={location_icon} alt="" /> <p>Aluva, Ernakulam</p>
                 </div>
             </div>
+            <SocialLinks className="contact-socials" />
         </div>
         <form onSubmit={onSubmit} className="contact-right">
         <input type="hidden" name="access_key" value="48f93888-7ed5-42a0-9deb-4cbd117f98d7"/>

@@ -4,22 +4,29 @@ import { useParams, useNavigate } from "react-router-dom";
 import mywork_data from "../assets/mywork_data";
 import "./ProjectPage.css";
 import HudButton from "../Components/ui/HudButton";
+import NotFound from "./NotFound";
 import { ArrowLeft, ChevronLeft, ChevronRight } from "lucide-react";
 
 const ProjectPage = () => {
   const { id } = useParams();
   const navigate = useNavigate();
 
-  // find project by id (id might be numeric string or index fallback)
+  // Look up by slug; old numeric links (/work/2) still resolve by array index.
   const project = useMemo(() => {
-    // try numeric index
-    const numeric = Number(id);
-    const foundById = mywork_data.find((w) => (w.id ?? "").toString() === id);
-    if (foundById) return foundById;
-    if (!Number.isNaN(numeric) && mywork_data[numeric]) return mywork_data[numeric];
-    // fallback to first if not found
-    return mywork_data[0] ?? null;
+    const bySlug = mywork_data.find((w) => w.id === id);
+    const found =
+      bySlug ?? (/^\d+$/.test(id ?? "") ? mywork_data[Number(id)] : undefined);
+    return found && !found.hidden ? found : null;
   }, [id]);
+
+  useEffect(() => {
+    if (!project) return undefined;
+    const previous = document.title;
+    document.title = `${project.w_name} · Alfred Shyam`;
+    return () => {
+      document.title = previous;
+    };
+  }, [project]);
 
   const images = project?.w_images ?? (project?.w_img ? [project.w_img] : []);
   const [index, setIndex] = useState(0);
@@ -39,7 +46,7 @@ const ProjectPage = () => {
     return () => window.removeEventListener("keydown", onKey);
   }, [images.length, navigate]);
 
-  if (!project) return <div className="project-page">Project not found</div>;
+  if (!project) return <NotFound />;
 
   const next = () => setIndex((i) => (i + 1) % images.length);
   const prev = () => setIndex((i) => (i - 1 + images.length) % images.length);

@@ -61,10 +61,11 @@ const SkillIcon = ({ mouseX, mouseY, skill, index }) => {
     <motion.div
       ref={ref}
       style={{ x: springX, y: springY, ...skill.pos }}
-      initial={{ opacity: 0, scale: 0.5 }}
-      whileInView={{ opacity: 1, scale: 1 }}
+      // Chips are visible from first paint; the in-view pop only scales.
+      initial={{ scale: 0.85 }}
+      whileInView={{ scale: 1 }}
       viewport={{ once: true }}
-      transition={{ delay: index * 0.08, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ delay: index * 0.03, duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
       className="floating-skill"
     >
       <motion.div

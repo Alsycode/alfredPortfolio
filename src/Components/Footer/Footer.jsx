@@ -4,6 +4,7 @@ import footer_logo from '../../assets/footer_logo.svg'
 import user_icon from '../../assets/user_icon.svg'
 import { SparklesCore } from '../ui/Sparkles'
 import HudButton from '../ui/HudButton'
+import SocialLinks from '../ui/SocialLinks'
 
 const Footer = () => {
   return (
@@ -51,6 +52,7 @@ const Footer = () => {
       <hr />
       <div className="footer-bottom">
         <p className="footer-bottom-left">© {new Date().getFullYear()} ALFRED SHYAM // ALL RIGHTS RESERVED</p>
+        <SocialLinks className="footer-socials" />
         <p className="footer-status"><span className="footer-dot" />SYS.ONLINE</p>
         {/* <div className="footer-bottom-right">
             <p>Term of Services</p>

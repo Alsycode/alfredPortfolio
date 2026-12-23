@@ -3,7 +3,6 @@ import { motion } from "framer-motion";
 import "./About.css";
 import CyberPortrait from "./CyberPortrait";
 import AboutContent from "./AboutContent";
-import SkillsPanel from "./SkillsPanel";
 import { HudDotGrid, HudIndex, HudVerticalLabel } from "./HudDecoration";
 import { stagger, viewportOnce } from "./hudMotion";
 
@@ -28,8 +27,6 @@ const About = () => (
         <div className="about__column">
           <AboutContent />
         </div>
-
-        <SkillsPanel />
       </div>
     </div>
 

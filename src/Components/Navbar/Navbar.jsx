@@ -34,9 +34,9 @@ const Navbar = () => {
         <span className='nav-logo__status' aria-hidden='true'>SYS.ONLINE</span>
       </a>
 
-      <img src={menu_open} onClick={openMenu} alt="" className='nav-mob-open' />
+      <img src={menu_open} onClick={openMenu} alt="Open menu" className='nav-mob-open' />
       <ul ref={menuRef} className="nav-menu" onClick={(e)=>{ if(e.target.closest("a")) closeMenu(); }}>
-        <img src={menu_close} onClick={closeMenu} alt="" className="nav-mob-close" />
+        <img src={menu_close} onClick={closeMenu} alt="Close menu" className="nav-mob-close" />
         {links.map((l, i) => (
           <li key={l.key} className={menu === l.key ? 'active' : ''}>
             <AnchorLink className='anchor-link' href={l.href} offset={l.offset}>

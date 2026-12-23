@@ -228,6 +228,9 @@
     clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
 }
 .contact-detail p{ color: #eae7f4; }
+.contact-mail{ color: inherit; text-decoration: none; }
+.contact-mail:hover, .contact-mail:focus-visible{ text-decoration: underline; }
+.contact-socials{ margin-top: 8px; }
 .contact-detail:hover{ border-color: var(--neon-magenta); }
 .contact-detail img{ filter: sepia(1) saturate(5) hue-rotate(-15deg); }
 

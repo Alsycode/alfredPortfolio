@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from "react";
 import "./Hero.css";
 import AnchorLink from "react-anchor-link-smooth-scroll";
 import HudButton from "../ui/HudButton";
-import { User, Layers, Target, ArrowRight } from "lucide-react";
+import { User, Layers, ArrowRight } from "lucide-react";
 import {
   SiReact,
   SiNextdotjs,
@@ -239,17 +239,6 @@ const Hero = () => {
               PROJECTS
               <br />
               COMPLETED
-            </div>
-          </div>
-          <div className="hero-m-stat">
-            <div className="hero-m-stat-icon">
-              <Target size={11} strokeWidth={2} />
-            </div>
-            <div className="hero-m-stat-value">100%</div>
-            <div className="hero-m-stat-label">
-              CLIENT
-              <br />
-              FOCUSED
             </div>
           </div>
         </div>

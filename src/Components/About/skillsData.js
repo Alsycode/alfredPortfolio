@@ -3,7 +3,6 @@ import {
   FaReact,
   FaNodeJs,
   FaLayerGroup,
-  FaUsers,
   FaGitAlt,
   FaFigma,
   FaDocker,
@@ -12,7 +11,6 @@ import {
   SiJavascript,
   SiNextdotjs,
   SiMongodb,
-  SiFigma,
   SiTypescript,
   SiExpress,
   SiTailwindcss,
@@ -20,20 +18,9 @@ import {
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
 
-export const skills = [
-  { id: "html-css", name: "HTML & CSS", level: 85, Icon: FaCode },
-  { id: "react", name: "React JS", level: 92, Icon: FaReact },
-  { id: "javascript", name: "JavaScript", level: 78, Icon: SiJavascript },
-  { id: "next", name: "Next.js", level: 88, Icon: SiNextdotjs },
-  { id: "node", name: "Node.js", level: 82, Icon: FaNodeJs },
-  { id: "mongodb", name: "MongoDB", level: 76, Icon: SiMongodb },
-  { id: "uiux", name: "UI/UX Design", level: 80, Icon: SiFigma },
-];
-
 export const stats = [
   { id: "years", value: "3+", label: ["Years", "Experience"], Icon: FaCode },
   { id: "projects", value: "20+", label: ["Projects", "Completed"], Icon: FaLayerGroup },
-  { id: "clients", value: "100%", label: ["Client", "Focused"], Icon: FaUsers },
 ];
 
 export const techStack = [

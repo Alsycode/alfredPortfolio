@@ -2,19 +2,21 @@ export const EASE = [0.22, 1, 0.36, 1];
 
 export const viewportOnce = { once: true, amount: 0.25 };
 
+// Content is always visible: the "hidden" states only offset position, never
+// opacity, so if the in-view observer never fires nothing stays invisible.
 export const fadeUp = {
-  hidden: { opacity: 0, y: 22 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.65, ease: EASE } },
+  hidden: { y: 16 },
+  show: { y: 0, transition: { duration: 0.3, ease: EASE } },
 };
 
 export const fadeIn = {
-  hidden: { opacity: 0 },
-  show: { opacity: 1, transition: { duration: 0.8, ease: EASE } },
+  hidden: {},
+  show: {},
 };
 
 export const slideLeft = {
-  hidden: { opacity: 0, x: -28 },
-  show: { opacity: 1, x: 0, transition: { duration: 0.7, ease: EASE } },
+  hidden: { x: -16 },
+  show: { x: 0, transition: { duration: 0.3, ease: EASE } },
 };
 
 export const stagger = (staggerChildren = 0.09, delayChildren = 0) => ({

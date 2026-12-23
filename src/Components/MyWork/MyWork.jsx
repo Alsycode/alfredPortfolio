@@ -80,6 +80,7 @@ const MyWork = () => {
     const active = FILTERS.find((f) => f.id === filter) ?? FILTERS[0];
     return mywork_data
       .map((work, index) => ({ work, index }))
+      .filter(({ work }) => !work.hidden)
       .filter(({ work }) =>
         active.keys ? active.keys.some((key) => work.tags?.includes(key)) : true
       );
@@ -156,7 +157,7 @@ const MyWork = () => {
           <WorkCard
             key={index}
             work={work}
-            to={`/work/${index}`}
+            to={`/work/${work.id ?? index}`}
             displayNo={position + 1}
             span={spans[position]}
           />

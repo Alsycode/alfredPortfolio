@@ -73,6 +73,7 @@ import levain_img from '../assets/maison-levain.webp'
 
 const mywork_data = [
   {
+    id: "maison-levain",
     w_no: 0,
     w_name: "Maison Levain — Walk Through a Paris Bakery",
     w_img: levain_img,
@@ -86,6 +87,7 @@ const mywork_data = [
   },
 
   {
+    id: "oat-ember",
     w_no: 0,
     w_name: "Oat & Ember — Pour in Spirals",
     w_img: oat_ember_img,
@@ -99,6 +101,7 @@ const mywork_data = [
   },
 
   {
+    id: "ember-bun",
     w_no: 0,
     w_name: "Ember & Bun — Smash Burger Scroll Story",
     w_img: ember_img,
@@ -112,6 +115,7 @@ const mywork_data = [
   },
 
   {
+    id: "hangr",
     w_no: 0,
     w_name: "HANGR — 3D Clothes Rack",
     w_img: hangr_img,
@@ -125,6 +129,7 @@ const mywork_data = [
   },
 
   {
+    id: "riverine-ai",
     w_no: 0,
     w_name: "riverine.ai",
     w_img: riverine_img,
@@ -136,8 +141,10 @@ const mywork_data = [
   },
 
   {
+    id: "this-portfolio",
     w_no: 0,
     w_name: "This Portfolio",
+    hidden: true, // removed from the list in the Phase 1 cleanup
     w_img: portfolio_poster,
     w_video: "/demo/stephy-portfolio-desktop.mp4",
     w_videos: ["/demo/stephy-portfolio-desktop.mp4", "/demo/stephy-portfolio-mobile.mp4"],
@@ -149,6 +156,7 @@ const mywork_data = [
   },
 
   {
+    id: "mini-greens",
     w_no: 0,
     w_name: "Mini Greens Company",
     w_img: mg1,
@@ -161,6 +169,7 @@ const mywork_data = [
   },
 
   {
+    id: "managed-farmlands",
     w_no: 1,
     w_name: "Managed Farmlands",
     w_img: mf1,
@@ -173,6 +182,7 @@ const mywork_data = [
   },
 
   {
+    id: "nature-kingdom-homestay",
     w_no: 2,
     w_name: "Nature Kingdom Homestay",
     w_img: nk1,
@@ -185,6 +195,7 @@ const mywork_data = [
   },
 
   {
+    id: "mern-learning-management-system",
     w_no: 4,
     w_name: "MERN Learning Management System",
     w_img: project7_img,
@@ -197,6 +208,7 @@ const mywork_data = [
   },
 
   {
+    id: "ecommerce-app",
     w_no: 5,
     w_name: "Ecommerce App",
     w_img: project8_img,
@@ -211,6 +223,7 @@ const mywork_data = [
   },
 
   {
+    id: "service-connect",
     w_no: 6,
     w_name: "Service Connect",
     w_img: project2_img,
@@ -223,6 +236,7 @@ const mywork_data = [
   },
 
   {
+    id: "next-blog-app",
     w_no: 8,
     w_name: "Next Blog App",
     w_img: project4_img,
@@ -235,6 +249,7 @@ const mywork_data = [
   },
 
   {
+  id: "hospital-admin-dashboard",
   w_no: 11,
   w_name: "Hospital Admin Dashboard",
   w_img: hospital5,   // thumbnail image
@@ -254,6 +269,7 @@ const mywork_data = [
 },
 
   {
+    id: "mainframe-studio",
     w_no: 12,
     w_name: "Mainframe Studio",
     w_img: "/port1/mainframe-01-hero.webp",
@@ -272,6 +288,7 @@ const mywork_data = [
   },
 
   {
+    id: "cast-render",
     w_no: 13,
     w_name: "Cast & Render",
     w_img: "/port2/desktop-01-hero.webp",
@@ -291,6 +308,7 @@ const mywork_data = [
   },
 
   {
+    id: "portfolio-collection-26",
     w_no: 14,
     w_name: "Portfolio Collection '26",
     w_img: "/port3/01-hero.webp",
@@ -310,6 +328,7 @@ const mywork_data = [
   },
 
   {
+    id: "novaai-automation-agency",
     w_no: 15,
     w_name: "NovaAI Automation Agency",
     w_img: "/port4/ui-01-hero.webp",
@@ -329,6 +348,7 @@ const mywork_data = [
   },
 
   {
+    id: "studio-story-agency",
     w_no: 16,
     w_name: "Studio Story Agency",
     w_img: "/port5/01-hero.webp",
@@ -348,6 +368,7 @@ const mywork_data = [
   },
 
   {
+    id: "vanguard-brand-studio",
     w_no: 17,
     w_name: "Vanguard Brand Studio",
     w_img: "/port6/01-hero.webp",
@@ -367,6 +388,7 @@ const mywork_data = [
   },
 
   {
+    id: "planet-jumping",
     w_no: 18,
     w_name: "Planet Jumping",
     w_img: "/port8/01-hero-mars.jpg",

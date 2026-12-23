@@ -12,7 +12,8 @@ import MyWork from "./Components/MyWork/MyWork";
 import Highlights from "./Components/Highlights/Highlights";
 import Contact from "./Components/Contact/Contact";
 import Footer from "./Components/Footer/Footer";
-import ProjectPage from "./pages/ProjectPage"; // <-- new page
+import ProjectPage from "./pages/ProjectPage";
+import NotFound from "./pages/NotFound";
 
 const App = () => {
   return (
@@ -36,6 +37,7 @@ const App = () => {
           }
         />
         <Route path="/work/:id" element={<ProjectPage />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
        <Footer />
     </>
