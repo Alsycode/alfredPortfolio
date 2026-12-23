@@ -9,6 +9,8 @@ import { ResultStats } from "@/components/work/ResultStats";
 import { NextProject } from "@/components/work/NextProject";
 import { TrackView } from "@/components/work/TrackView";
 import { CtaBand } from "@/components/home/CtaBand";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { site } from "@/content/site";
 import { caseStudies, getCaseStudy } from "@/content/case-studies";
 import { filled } from "@/lib/content";
 
@@ -20,7 +22,7 @@ export async function generateMetadata({ params }: PageProps<"/work/[slug]">): P
   const { slug } = await params;
   const study = getCaseStudy(slug);
   if (!study) return {};
-  const description = `${study.summary}. Case study: ${study.industry.toLowerCase()} project in ${study.location}, built by Alfred Shyam.`;
+  const description = study.seoDescription;
   return {
     title: `${study.client} case study`,
     description,
@@ -53,6 +55,22 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
   return (
     <article>
       <TrackView slug={study.slug} />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          name: `${study.client} case study`,
+          headline: study.title,
+          description: study.summary,
+          url: `${site.url}/work/${study.slug}`,
+          image: `${site.url}${study.cover.src}`,
+          creator: { "@id": `${site.url}/#person` },
+          author: { "@type": "Person", name: site.name, url: site.url },
+          about: { "@type": "WebSite", name: study.title, url: study.liveUrl },
+          ...(filled(study.year) ? { dateCreated: study.year } : {}),
+          keywords: [study.industry, ...study.stack].join(", "),
+        }}
+      />
       <Container className="pb-12 pt-10 md:pb-16 md:pt-16">
         <p className="font-mono text-sm uppercase tracking-[0.14em] text-accent-ink">Case study</p>
         <h1 className="mt-4 max-w-4xl text-balance text-4xl font-semibold leading-[1.02] tracking-tight md:text-7xl">

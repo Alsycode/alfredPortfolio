@@ -15,6 +15,8 @@ export type CaseStudy = {
   slug: string;
   title: string;
   summary: string;
+  /** 140–160 characters, used as the meta description. */
+  seoDescription: string;
   client: string;
   industry: string;
   location: string;

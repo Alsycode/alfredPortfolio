@@ -3,11 +3,13 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { ThemeProvider } from "@/components/layout/ThemeProvider";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { SiteJsonLd } from "@/components/seo/SiteJsonLd";
+import { Analytics } from "@/components/seo/Analytics";
 import { site } from "@/content/site";
 import "./globals.css";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"], display: "swap" });
-const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"], display: "swap" });
+const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"], display: "swap", preload: false });
 
 const description =
   "Freelance React & Next.js developer in Kochi, India. I build fast, SEO-ready websites and web apps for D2C, hospitality and real-estate brands worldwide.";
@@ -50,6 +52,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </main>
           <Footer />
         </ThemeProvider>
+        <SiteJsonLd />
+        <Analytics />
       </body>
     </html>
   );

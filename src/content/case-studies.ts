@@ -13,6 +13,7 @@ const img = (slug: string, file: string, width: number, height: number, alt: str
 export const caseStudies: CaseStudy[] = [
   {
     slug: "mini-greens",
+    seoDescription: "Case study: subscription e-commerce for Mini Greens, India's first microgreens brand. A search-friendly online store built by freelance developer Alfred Shyam.",
     title: "Mini Greens Company",
     summary: "Subscription e-commerce for India's first microgreens brand",
     client: "Mini Greens", // {{TODO: the live site now shows B2Greens branding; confirm the client name to use}}
@@ -62,6 +63,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "managed-farmlands",
+    seoDescription: "Case study: a farmland marketplace connecting verified builders with buyers across India, built by Alfred Shyam, freelance React & Next.js developer.",
     title: "Managed Farmlands",
     summary: "A farmland marketplace connecting verified builders with buyers across India",
     client: "Managed Farmlands",
@@ -106,6 +108,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "nature-kingdom-homestay",
+    seoDescription: "Case study: a cinematic booking site for Nature Kingdom, a coffee-estate homestay in Chikmagalur, built by Alfred Shyam, freelance React & Next.js developer.",
     title: "Nature Kingdom Homestay",
     summary: "A cinematic booking site for a coffee-estate homestay in Chikmagalur",
     client: "Nature Kingdom",
