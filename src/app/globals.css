@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+/* Dark mode follows the `.dark` class that next-themes puts on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------- design tokens (rebuild plan §2.4) ---------- */
+:root {
+  --bg: #fafaf7;
+  --bg-elevated: #ffffff;
+  --fg: #111111;
+  /* #9A9AA3 fails 4.5:1 on the light background, so light mode uses a darker grey */
+  --muted: #5c5c66;
+  --accent: #df8908;
+  --accent-ink: #8f5300; /* accent used as text on light backgrounds (5.6:1) */
+  --on-accent: #0b0b0f;
+  --border: rgba(17, 17, 17, 0.1);
+  --grid-line: rgba(17, 17, 17, 0.045);
+}
+
+.dark {
+  --bg: #0b0b0f;
+  --bg-elevated: #131318;
+  --fg: #ededed;
+  --muted: #9a9aa3;
+  --accent: #df8908;
+  --accent-ink: #f0a33a;
+  --on-accent: #0b0b0f;
+  --border: rgba(255, 255, 255, 0.08);
+  --grid-line: rgba(255, 255, 255, 0.035);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-elevated: var(--bg-elevated);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-line: var(--border);
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  /* type scale: 14 / 16 / 18 / 24 / 32 / 48 / 72-96 */
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-5xl: 3rem;
+  --text-hero: clamp(2.75rem, 7vw, 5.75rem);
+
+  --radius-card: 12px;
+  --container-content: 1200px;
+  --container-text: 720px;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  /* Accordion markers: we draw our own */
+  summary {
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@layer utilities {
+  /* Faint engineering grid used behind the hero and CTA band */
+  .bg-grid {
+    background-image:
+      linear-gradient(var(--grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 64px 64px;
+    background-position: -1px -1px;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+}
