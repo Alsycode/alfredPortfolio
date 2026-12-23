@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import "./HudDecoration.css";
 import { fadeIn, fadeUp } from "./hudMotion";
 
-/** "// 01 ————————•" index rule that sits above the heading. */
+/** "// 01 ----------------" index rule that sits above the heading. */
 export const HudIndex = ({ index = "01", label, className = "" }) => (
   <motion.div
     className={`hud-index ${className}`}

@@ -66,9 +66,38 @@ import mg9 from '../assets/miniGreens/9.webp'
 
 import portfolio_poster from '../assets/profile-cyber.webp'
 import riverine_img from '../assets/riverine-ai.jpg'
+import hangr_img from '../assets/hangr.webp'
 import ember_img from '../assets/ember-and-bun.webp'
+import oat_ember_img from '../assets/oat-ember.webp'
+import levain_img from '../assets/maison-levain.webp'
 
 const mywork_data = [
+  {
+    w_no: 0,
+    w_name: "Maison Levain — Walk Through a Paris Bakery",
+    w_img: levain_img,
+    w_video: "/demo/maison-levain-desktop.mp4",
+    w_videos: ["/demo/maison-levain-desktop.mp4", "/demo/maison-levain-mobile.mp4"],
+    w_description:
+      "An interactive dollhouse tour of a Paris bakery on one full-screen WebGL canvas. Flip the lights, ovens, street lamps, fresh bread and front door, and a shader blends between photo variants of the same room in real time. Pick a room and you walk in at eye level: six walk-through films are demuxed with mp4box.js and decoded frame by frame with WebCodecs in a Web Worker, then mixed on the GPU so the walk follows your scroll, keys or a chip tap, forwards or backwards, without a cut. Drag to look around, tap dots for the croissant, canelé and café crème, fill a box and set it aside for 7:00, with a live minimap and a dedicated phone layout.",
+    tags: ["Next.js", "WebGL", "WebCodecs", "Animation", "Live"],
+    live: "https://maison-levain-sigma.vercel.app/",
+    code: "",
+  },
+
+  {
+    w_no: 0,
+    w_name: "Oat & Ember — Pour in Spirals",
+    w_img: oat_ember_img,
+    w_video: "/demo/oat-ember-desktop.mp4",
+    w_videos: ["/demo/oat-ember-desktop.mp4", "/demo/oat-ember-mobile.mp4"],
+    w_description:
+      "A single-page coffee roastery site built as one continuous scroll film. A canvas splash pours a caramel spiral that bursts open onto the page, then a green-screen film is chroma-keyed live in raw WebGL and scrubbed by scroll, with the stream spilling over the navigation, 3D Anton type tags spinning through the vortex, and a dive into the cup. A circle reveal opens onto a Three.js carousel of six coffee bags with decal labels, ACES-toned lighting, a glowing shader orbit line, curved SVG tasting notes and drag, click or arrow-key switching. Models are meshopt-compressed from 7–11 MB to under 400 KB.",
+    tags: ["Next.js", "Three.js", "WebGL", "Animation", "Live"],
+    live: "https://oat-and-ember-silk.vercel.app/",
+    code: "",
+  },
+
   {
     w_no: 0,
     w_name: "Ember & Bun — Smash Burger Scroll Story",
@@ -79,6 +108,19 @@ const mywork_data = [
       "A scroll-scrubbed product story for a smash-burger kitchen, where a single burger is the hero of the whole page. Three pre-rendered clips are decoded frame by frame with WebCodecs and mp4box.js in a Web Worker, cached as bitmaps and drawn to a canvas, so the film plays forwards and backwards with your scroll without stutter: ingredients drop into place, a squeeze bottle pipes house sauce, the stack splits into labelled layers, cheese sauce pours, and the finished burger flies onto its plinth in the menu line-up. Lenis smooth scrolling, scroll-timed typography and a dedicated phone layout.",
     tags: ["Next.js", "Canvas", "Animation", "WebCodecs", "Live"],
     live: "https://ember-and-bun-flax.vercel.app/",
+    code: "",
+  },
+
+  {
+    w_no: 0,
+    w_name: "HANGR — 3D Clothes Rack",
+    w_img: hangr_img,
+    w_video: "/demo/hangr-desktop.mp4",
+    w_videos: ["/demo/hangr-desktop.mp4", "/demo/hangr-mobile.mp4"],
+    w_description:
+      "An experimental fashion storefront where the clothes actually hang. Garments drop onto a chrome rail and swing on a real damped-pendulum physics loop, brush aside as your cursor passes, and turn to face you on hover. Tap one and it flies into a product view you can drag to spin, with colourways, sizes and an add-to-bag flow. The 3D is pure CSS: each stock photo is cut out with an automated background-removal pipeline and stacked in layers for thickness. No WebGL or 3D engine.",
+    tags: ["Next.js", "Animation", "3D", "E-commerce", "Live"],
+    live: "https://hangr-hanging-rack.vercel.app/",
     code: "",
   },
 

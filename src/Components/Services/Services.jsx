@@ -60,7 +60,7 @@ const Services = () => {
             <span className="services-h-neon" data-text="HELP">HELP</span>
           </h2>
           <p className="services-lead">
-            Pick the scope closest to what you need — every project starts
+            Pick the scope closest to what you need. Every project starts
             with a free, no-pressure chat to scope the details.
           </p>
         </div>

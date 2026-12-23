@@ -8,7 +8,7 @@
   --gap: 24px;
 }
 
-/* Section wrapper — full-bleed hero with base/reveal image layers */
+/* Section wrapper - full-bleed hero with base/reveal image layers */
 .hero{
   position: relative;
   width: 100%;
@@ -389,6 +389,16 @@
     box-shadow: 0 0 10px rgba(180,21,255,0.6);
   }
 
+  .hero .hero-m-role{
+    margin: 0;
+    width: auto;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: var(--accent-b);
+  }
+
   /* `.hero p` from the 1024px block outranks a bare `.hero-m-desc` */
   .hero .hero-m-desc{
     margin: 0;
@@ -419,7 +429,7 @@
   /* backdrop layer: sits behind the copy, bleeds past the section padding and
      fades into the page at the top and bottom so text stays readable */
   /* a flex item, so the band is exactly the space left between the copy above
-     and the badge/stats/tech below — percentages drifted on short screens */
+     and the badge/stats/tech below - percentages drifted on short screens */
   .hero-m-portrait{
     position: relative;
     z-index: 0;

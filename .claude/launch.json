@@ -4,8 +4,71 @@
     {
       "name": "dev",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
       "port": 5173
+    },
+    {
+      "name": "hanging-rack",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "../hanging-rack",
+        "run",
+        "dev",
+        "--",
+        "-p",
+        "3100"
+      ],
+      "port": 3100
+    },
+    {
+      "name": "ember-and-bun",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "../ember-and-bun", "run", "dev", "--", "-p", "3200"],
+      "port": 3200
+    },
+    {
+      "name": "hanging-rack-prod",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "../hanging-rack",
+        "run",
+        "start",
+        "--",
+        "-p",
+        "3101"
+      ],
+      "port": 3101
+    },
+    {
+      "name": "maison-levain",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "../maison-levain",
+        "run",
+        "dev",
+        "--",
+        "-p",
+        "3400"
+      ],
+      "port": 3400
+    },
+    {
+      "name": "oat-and-ember",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "../oat-and-ember", "run", "dev", "--", "-p", "3300"],
+      "port": 3300
+    },
+    {
+      "name": "oat-and-ember-prod",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "../oat-and-ember", "run", "start", "--", "-p", "3301"],
+      "port": 3301
     }
   ]
 }

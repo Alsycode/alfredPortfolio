@@ -41,7 +41,7 @@
 }
 
 /* the frame is a flex container (for shrink-to-fit sizing), which makes its
-   lone child a flex item — without flex-grow it would stay content-sized
+   lone child a flex item - without flex-grow it would stay content-sized
    even when an ancestor stretches the frame (e.g. flex:1 button rows),
    leaving the gradient "border" background exposed as a solid block */
 .hud-btn__frame > .hud-frame__inner{

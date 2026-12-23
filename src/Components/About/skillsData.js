@@ -54,5 +54,5 @@ export const techStack = [
 
 export const aboutParagraphs = [
   "I'm a Full Stack Developer with 3 years of professional experience building and shipping web applications. Throughout my career, I've had the privilege of collaborating with prestigious organizations, contributing to their success and growth.",
-  "My passion for development goes beyond just code — I enjoy solving real-world problems, creating modern and intuitive user experiences, and continuously learning new technologies.",
+  "My passion for development goes beyond just code. I enjoy solving real-world problems, creating modern and intuitive user experiences, and continuously learning new technologies.",
 ];

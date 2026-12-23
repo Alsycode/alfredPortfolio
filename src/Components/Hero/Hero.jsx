@@ -94,27 +94,26 @@ const Hero = () => {
         <div className="hero-right">
           <div className="hero-status">
             <span className="hero-status-dot" />
-            SYS.ONLINE // KOCHI, IN
+            AVAILABLE FOR NEW PROJECTS // KOCHI, IN
           </div>
 
           <h1 className="hero-title">
-            <span className="hero-pre">&gt; HELLO, WORLD. I AM</span>
+            <span className="hero-pre">&gt; HELLO, I AM</span>
             <span className="hero-name">ALFRED SHYAM</span>
             <span className="hero-sub">
-              FULL STACK ENGINEER<span className="hero-cursor">_</span>
+              WEB &amp; APP DEVELOPER<span className="hero-cursor">_</span>
             </span>
           </h1>
 
           <p className="hero-desc">
-            Building fast, neon-lit interfaces from the grid. 3 years of
-            shipping pixel-perfect experiences across React, Next.js, React
-            Native, and the full HTML/CSS/JS stack.
+            I build fast websites and mobile apps for startups and small
+            businesses, from idea to launch. Kochi-based, working worldwide.
           </p>
 
           <div className="hero-action">
             <HudButton
               size="lg"
-              label="Initiate contact"
+              label="Get a free quote"
               icon={<ArrowRight size={16} strokeWidth={2.5} />}
               as={AnchorLink}
               offset={50}
@@ -124,15 +123,16 @@ const Hero = () => {
             <HudButton
               size="sm"
               tone="dim"
-              label="Download CV"
-              href="/resume-alf.pdf"
-              download="Alfred-Shyam-Resume.pdf"
+              label="See my work"
+              as={AnchorLink}
+              offset={70}
+              href="#work"
             />
           </div>
 
           <p className="hero-availability">
             <span className="hero-availability__dot" aria-hidden="true" />
-            Open to new projects — I usually reply within 24h
+            Free estimate. I reply within 24h
           </p>
         </div>
       </div>
@@ -147,7 +147,7 @@ const Hero = () => {
 
           <div className="hero-m-status">
             <span className="hero-m-dot" />
-            SYS.ONLINE // KOCHI, IN
+            OPEN FOR PROJECTS // KOCHI, IN
           </div>
 
           <h1 className="hero-m-title">
@@ -155,29 +155,30 @@ const Hero = () => {
             <span className="hero-m-last">SHYAM</span>
           </h1>
           <span className="hero-m-underline" aria-hidden="true" />
+          <p className="hero-m-role">WEB &amp; MOBILE APP DEVELOPER</p>
 
           <p className="hero-m-desc">
-            Building fast, modern web experiences from the grid. 3 years of
-            shipping pixel-perfect applications across React, Next.js, React
-            Native and the web.
+            I build fast websites and mobile apps for startups and small
+            businesses, from first idea to launch. Free project estimate, reply
+            within 24h.
           </p>
 
           <div className="hero-m-actions">
             <HudButton
               size="sm"
-              label="View my work"
+              label="Get a free quote"
               icon={<ArrowRight size={14} strokeWidth={2.5} />}
               as={AnchorLink}
-              href="#work"
-              offset={70}
+              href="#contact"
+              offset={50}
               frameClassName="hero-m-btn-frame"
             />
             <HudButton
               size="sm"
-              label="Get in touch"
+              label="See my work"
               as={AnchorLink}
-              href="#contact"
-              offset={50}
+              href="#work"
+              offset={70}
               frameClassName="hero-m-btn-frame"
             />
           </div>
@@ -209,9 +210,9 @@ const Hero = () => {
           <div className="hero-m-badge">
             <span className="hero-m-badge-dot" />
             <span>
-              CURRENTLY BUILDING
+              OPEN FOR PROJECTS
               <br />
-              BETTER WEB EXPERIENCES
+              WEBSITES + MOBILE APPS
               <span className="hero-m-badge-dash" />
             </span>
           </div>

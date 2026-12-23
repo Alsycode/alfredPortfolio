@@ -48,7 +48,7 @@ const Contact = () => {
     <div id='contact' className='contact'>
       <div className="contact-bg" aria-hidden="true" />
       <div className="title-box contact-head">
-        <span className="contact-tag">// 03 — OPEN_CHANNEL</span>
+        <span className="contact-tag">// 03 - OPEN_CHANNEL</span>
         <h1>
           <span className="contact-h-light">GET IN</span>{" "}
           <span className="contact-h-neon" data-text="TOUCH">TOUCH</span>
@@ -89,7 +89,7 @@ const Contact = () => {
             <div className="contact-status" role="status" aria-live="polite">
               {status === 'success' && (
                 <p className="contact-status--success">
-                  Message sent — I&apos;ll reply within 24h.
+                  Message sent. I&apos;ll reply within 24h.
                 </p>
               )}
               {status === 'error' && (
